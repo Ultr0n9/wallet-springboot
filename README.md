@@ -60,10 +60,7 @@ and 8 threads x 50 random transfers checking no balance goes negative and total 
 - Spring Web
 - Spring Validation
 - MySQL 8.4
-- Flyway Migration
 - Maven
-- JUnit 5
-- Testcontainers
 - Docker
   
 ## Example Workflow
