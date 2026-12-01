@@ -14,7 +14,7 @@ mvn test                      # integration tests (Testcontainers starts its own
 ## API
 | Method | Path | Body | Result |
 |---|---|---|---|
-| POST | `/api/v1/accounts` | `{"owner":"Asha"}` | 201 `{id, owner, balance}` |
+| POST | `/api/v1/accounts` | `{"owner":"Asish"}` | 201 `{id, owner, balance}` |
 | GET | `/api/v1/accounts/{id}` | | 200 balance in paise |
 | POST | `/api/v1/accounts/{id}/deposits` | `{"amount":5000}` | 201 |
 | POST | `/api/v1/transfers` | `{"from":"<id>","to":"<id>","amount":2500}` | 201, or 422 `insufficient_funds` |
@@ -51,6 +51,35 @@ db/migration  Flyway SQL; the schema lives here, Hibernate does not generate it
 `TransferServiceTest`: transfer works, transfer refused, idempotent replay, key reused with a different request,
 and 8 threads x 50 random transfers checking no balance goes negative and total money is unchanged.
 `WalletApiTest`: the same flows over HTTP, plus 400 and 404 cases.
+
+## Technology Stack
+
+- Java 17
+- Spring Boot 3
+- Spring Data JPA
+- Spring Web
+- Spring Validation
+- MySQL 8.4
+- Flyway Migration
+- Maven
+- JUnit 5
+- Testcontainers
+- Docker
+  
+## Example Workflow
+
+1. Create an account for Asish.
+2. Create an account for Bubun.
+3. Deposit 10000 paise into Asish's account.
+4. Transfer 2500 paise from Asish to Bubun.
+5. Check both account balances.
+
+Expected result:
+
+- Asish: 7500 paise
+- Bubun: 2500 paise
+
+
 
 ## One thing I'd change
 Idempotency keys are stored forever and are global, not per client. I'd scope them per caller and expire them after
