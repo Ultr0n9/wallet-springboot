@@ -23,7 +23,7 @@ Deposits and transfers take an optional `Idempotency-Key` header. Same key + sam
 first response; same key + different request returns 409. Errors are RFC 7807 JSON with a `code` field.
 
 ```
-curl -s -XPOST localhost:8080/api/v1/accounts -H 'Content-Type: application/json' -d '{"owner":"Asha"}'
+curl -s -XPOST localhost:8080/api/v1/accounts -H 'Content-Type: application/json' -d '{"owner":"Asish"}'
 ```
 
 ## Layout
