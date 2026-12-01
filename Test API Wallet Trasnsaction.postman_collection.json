@@ -1,0 +1,70 @@
+{
+  "info": {
+    "_postman_id": "d90c60d6-842e-4d44-a6dc-d5d3b0ca7963",
+    "name": "Test API Wallet Trasnsaction",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "60671051",
+    "_collection_link": "https://go.postman.co/collection/60671051-d90c60d6-842e-4d44-a6dc-d5d3b0ca7963?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Account Management",
+      "item": [
+        {
+          "name": "New Request",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": ""
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "New Request",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": ""
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Deposit APIs",
+      "item": [
+        {
+          "name": "New Request",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": ""
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Transfer APIs",
+      "item": [
+        {
+          "name": "New Request",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": ""
+            }
+          },
+          "response": []
+        }
+      ]
+    }
+  ]
+}
